@@ -5,14 +5,14 @@
 	"related-skills": 51,
 	"contribution": [
 		"Developed a dynamic music system that fades certain tracks in or out depending on the situation",
-		"Created highly maluable dev tools so I didn't have to re design the entire game whenever I added a new ability",
-		"Art, Music, and sfx"
+		"Created highly malleable dev tools so I didn't have to redesign the entire game whenever I added a new ability",
+		"Art, music, and SFX"
 	],
 	"notes": [
-		"The term 'Frong' is a portmanteau of 'Frog' and 'Pong'",
-		"This game is the second entry in my minigames' collection",
-		"I used to think this one of the \"weaker\" entries here, but when I took a look at just how useful the music engine was I decided it earned a place among the exhibits, as I also shamelessly stole my own code to use as the blueprint in almost all my other projects.",
-		"Because of this games two-player nature I ended up playing this with my roommate a fair bit over the course of it's development"
+		"The term 'Frong' is a portmanteau of 'Frog' and 'Pong'.",
+		"This game is the second entry in my minigame collection.",
+		"I used to think this was one of the \"weaker\" entries here, but when I took a look at just how useful the music engine was, I decided it earned a place among the exhibits, as I also shamelessly stole my own code to use as the blueprint in almost all my other projects.",
+		"Because of this game's two-player nature, I ended up playing this with my roommate a fair bit over the course of its development."
 	],
 	"main-image": "202/FrongChoas",
 	"slide-show": [

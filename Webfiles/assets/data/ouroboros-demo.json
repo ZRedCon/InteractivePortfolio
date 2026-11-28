@@ -1,18 +1,18 @@
 {
 	"name": "Space Station: Ouroboros (HYS version)",
 	"time": [ "6/2026", "8/2026" ],
-	"description": "Due to sheer difference in responsibilities compared to when I was working with a team to working on it solo: I am spliting SS: Ouroboros between the two (Also gives me the opportunity to talk about it more",
+	"description": "Due to the sheer difference in responsibilities between working with a team and working on it solo, I am splitting SS: Ouroboros into two entries (it also gives me the opportunity to talk about it more).",
 	"related-skills": 247,
 	"contribution": [
 		"Helped with player movement",
 		"Audio and music",
 		"Created all but one of the tilemaps for the levels",
 		"Designed and implemented the two flying drone enemies",
-		"Level Designer"
+		"Level designer"
 	],
 	"notes": [
-		"It's an interesting experience to go back to this version of the project, I can really see why I wanted to continue this after everyone moved onto other things",
-		"This is the project that really gave me confidence that I can be a good artist. The docking bay tileset in particular is one I've grown SUPER attached to, which is probably why it was the first area I completely reworked when I got my hands on it compeletly"
+		"It's an interesting experience to go back to this version of the project; I can really see why I wanted to continue this after everyone moved on to other things.",
+		"This is the project that really gave me confidence that I can be a good artist. The docking bay tileset in particular is one I've grown SUPER attached to, which is probably why it was the first area I completely reworked once the project was fully in my hands."
 	],
 	"main-image": "SSOuroborus/Demo/TitleScreen",
 	"slide-show": [
@@ -22,7 +22,7 @@
 	],
 	"related-links": [
 		{
-			"display-text": "ITCH;;Demo",
+			"display-text": "ITCH;;Prototype",
 			"url": "https://genuinesanta.itch.io/space-station-ouroboros-demo"
 		},
 		{

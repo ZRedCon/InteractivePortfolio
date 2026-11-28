@@ -1,16 +1,16 @@
 {
 	"name": "Dungeon Raider",
 	"time": [ "2/2025", "5/2025" ],
-	"description": "In dungeon raider you are a dwarf hunting for treasure in some very haszardous mines; stuck in a cycle of making gains and spending on upgrades for the rest of your life.",
+	"description": "In Dungeon Raider, you are a dwarf hunting for treasure in some very hazardous mines, stuck in a cycle of making gains and spending on upgrades for the rest of your life.",
 	"related-skills": 119,
 	"contribution": [
-		"I did some heavy boilerplate work, the biggest thing was a sort of sequencer/timer/animator that allowed for more dynamic behaviors and animations.",
-		"I was also the only one to do enemy work, so the design, implemtation, and sprites for the 3 enemies (seen on slide 3) were designed by me!",
-		"I was the only person who worked on audio, so all sfx, and the OST were done by me."
+		"I did some heavy boilerplate work; the biggest thing was a sort of sequencer/timer/animator that allowed for more dynamic behaviors and animations.",
+		"I was also the only one to do enemy work, so the design, implementation, and sprites for the 3 enemies (seen on slide 3) were all done by me!",
+		"I was the only person who worked on audio, so all SFX and the OST were done by me."
 	],
 	"notes": [
-		"This is the project where I learned that it's not wise to grind out an entire audio engine and sound effects in one day, I have no idea how I managed to finish it and get sleep the same night.",
-		"Fun Fact: The entire audio engine and all the sound effects for this game were made in less than a day for the deadline"
+		"I handled a lot of the internals for this project, and it helped me learn a lot of good coding practices: Like how if you have the ability to disable a scripts functionality in a parent class, you should always have the parent class be in charge of turning things off instead of starting every single function in the child class with \"if (IsDisabled) return;\" and bloating the HELL out of the project for it.",
+		"Fun Fact: The entire audio engine and all the sound effects for this game were made in less than a day for the deadline."
 	],
 	"main-image": "Dungeon Raider/GamePlay1",
 	"slide-show": [
@@ -26,7 +26,7 @@
 			"url": "https://genuinesanta.itch.io/dungeon-raider"
 		},
 		{
-			"display-text": "GH;;Github Repo",
+			"display-text": "GH;;GitHub Repo",
 			"url": "https://github.com/ActuallySanta/Dungeon-Raider"
 		}
 	]

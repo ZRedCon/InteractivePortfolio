@@ -1,17 +1,17 @@
 {
 	"name": "Hideous Instakill",
 	"time": [ "12/2025", "12/2025" ],
-	"description": "This \"I Wanna be The Guy\" inspired fps contains light metroidvania elements, a ton of flashing lights, and a lot of rage in your future.",
-	"related-skills": 7,
+	"description": "This \"I Wanna Be the Guy\"-inspired FPS contains light metroidvania elements, a ton of flashing lights, and a lot of rage in your future.",
+	"related-skills": 23,
 	"contribution": [
 		"This was what taught me ProBuilder's new interface in Unity!~",
-		"Pretty much all coding beyond what unity gave out of the box",
-		"I wrote the music; it's actually one of the first songs I ever wrote :D"
+		"Pretty much all coding beyond what Unity gave out of the box",
+		"I wrote the music; it's actually one of the first songs I ever wrote that found a home in this project :D"
 	],
 	"notes": [
-		"This is the first truly 3D game I have compeleted. While yes Highway to Hell uses 3D visuals, you could display this game 1-1 using purely 2D top down assets, so I don't consider it a real 3D game.",
-		"This is THE MOST CRUNCHED project here with almost the entire thing being made in less than 3 days and a combined 8 hours of sleep.",
-		"I think one of the most interesting things I pulled off with this one is how I handled the environment, while yes every wall and floor has a the same texture, thinks like honkey geometry in the sewers or tinting in the lab did wonders for making each area still feel like it had it's own identity in some shape or form"
+		"This is the first truly 3D game I have completed. While, yes, Highway to Hell uses 3D visuals, you could display that game 1:1 using purely 2D top-down assets, so I don't consider it a real 3D game. (And The Last Beach is more a tech demo than a real game)",
+		"This is THE MOST CRUNCHED project here, with almost the entire thing being made in less than 3 days on a combined 8 hours of sleep.",
+		"I think one of the most interesting things I pulled off with this one is how I handled the environment. While, yes, every wall and floor has the same texture, things like wonkey geometry in the sewers or tinting in the lab did wonders for making each area still feel like it had its own identity in some shape or form."
 	],
 	"main-image": "202/HIFinalBoss",
 	"slide-show": [
@@ -21,7 +21,7 @@
 	],
 	"related-links": [
 		{
-			"display-text": "Play It",
+			"display-text": "Play it",
 			"url": "https://igme-202-2251.github.io/202-work-ZRedCon/Project_04/"
 		},
 		{
