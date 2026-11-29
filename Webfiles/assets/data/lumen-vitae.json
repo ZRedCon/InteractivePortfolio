@@ -14,7 +14,7 @@
 	],
 	"notes": [
 		"This project is really fun to work on; things like procedural animation were really tough to figure out and very fun to work on. It actually also marks the first time I worked heavily with Godot's shader system!",
-		"Despite all the procedural animations you can see in gameplay, there are actually only two in total: a gradient interpolator used by the background and shop sprites, and a vertex offset shader used to create the sun and the candle's flame.",
+		"Despite all the procedural animations you can see in gameplay, there are actually only two systems in total: a gradient interpolator used by the background and shop sprites, and a vertex offset shader used to create the sun and the candle's flame.",
 		"I usually consider myself to be the \"audio person\" for projects I work on, but usually I end up spending most of my time learning how to make the sounds I want rather than perfecting them; this game is one of the few times I felt my vision for the audio system could be truly realized, even though my voice acting skills aren't the greatest."
 	],
 	"main-image": "LumenVitae/Night",

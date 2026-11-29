@@ -1,16 +1,16 @@
 {
 	"name": "Blood Machines",
 	"time": [ "6/2026", "6/2026" ],
-	"description": "Blood Machines is a Minecraft tech mod that is heavily inspired by Ultrakill; the machines in the mod run on the blood you collect from your enemies. (Note: at the time of writing, the mod hasn't gotten this far.)",
+	"description": "Blood Machines is a Minecraft tech mod that is heavily inspired by Ultrakill; the machines in the mod run on the blood you collect from your enemies as you build more and more powerful armaments... Or atleast that's what I hope to make it some day when I return to it. Currently only some items and blood generation exist. :/",
 	"related-skills": 71,
 	"contribution": [
 		"Block textures",
 		"Item and block behaviors",
-		"My largest accomplishment from this mod is a type of tree that functions like the trees in Ultrakill's 7-3."
+		"My largest accomplishment from this mod is a type of tree that functions like the trees in Ultrakill's 7-3 (Growing when things are killed near them)."
 	],
 	"notes": [
 		"While I haven't worked on it in a long while, I do plan on coming back to this one; Minecraft and Ultrakill are two of my favorite games, which has carried the spark of passion for this project several months past when I stopped working on it.",
-		"I am not exaggerating when I say modding Minecraft is THE MOST TECHNICALLY CHALLENGING THING I have EVER done. Something as simple as adding a normal-ass block took what felt like my entire academic and personal education to comprehend, let alone implement. (I made this with Forge, if you're curious; can't speak on Fabric.)"
+		"I am not exaggerating when I say modding Minecraft is THE MOST TECHNICALLY CHALLENGING THING I have EVER done. Something as simple as adding a normal (basic (boring)) block took what felt like my entire academic and personal education to comprehend, let alone implement. (I made this with Forge, if you're curious; can't speak on Fabric.)"
 	],
 	"main-image": "BloodMachines/2026-11-25_15.41.34",
 	"slide-show": [

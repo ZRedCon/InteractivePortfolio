@@ -6,7 +6,7 @@
 	"contribution": [
 		"Custom models",
 		"Texture work",
-		"Uniform JSON parsing",
+		"Made system that made it so Godot editor, web build, and actual website all use the same JSON files",
 		"Procedural map generation"
 	],
 	"notes": [

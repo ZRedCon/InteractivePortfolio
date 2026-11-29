@@ -10,7 +10,8 @@
 	],
 	"notes": [
 		"I handled a lot of the internals for this project, and it helped me learn a lot of good coding practices: Like how if you have the ability to disable a scripts functionality in a parent class, you should always have the parent class be in charge of turning things off instead of starting every single function in the child class with \"if (IsDisabled) return;\" and bloating the HELL out of the project for it.",
-		"Fun Fact: The entire audio engine and all the sound effects for this game were made in less than a day for the deadline."
+		"Fun Fact: The entire audio engine and all the sound effects for this game were made in less than a day for the deadline.",
+		"The projectile system here was inspired by terraria's; there's a set amount of \"projectiles\" loaded when the game starts and they get filled in with actual instances when needed. What different however, is that instead of what terraria does where maxing the number of entities prevents new ones from spawning, the entity counter wraps around itself and starts removing the earlier projectiles."
 	],
 	"main-image": "Dungeon Raider/GamePlay1",
 	"slide-show": [
