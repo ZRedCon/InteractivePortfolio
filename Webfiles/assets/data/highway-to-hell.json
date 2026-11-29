@@ -1,8 +1,8 @@
 {
 	"name": "Highway to Hell",
 	"time": [ "10/2025", "10/2025" ],
-	"description": "Highway to Hell is an endless runner-style game where you must manage your speed, keep the temperature of your trucks freezers low, and steer yourself to the center of the road. Oh yeah, and avoid looking at your passenger, Jerome; he doesn't like that very much.",
-	"related-skills": 182,
+	"description": "Highway to Hell is an endless runner-style game where you must manage your speed, keep the temperature of your truck's freezers low, and steer yourself to the center of the road. Oh yeah, and avoid looking at your passenger, Jerome; he doesn't like that very much.",
+	"related-skills": 246,
 	"contribution": [
 		"Camera movement",
 		"Steering wheel and pedal selection",

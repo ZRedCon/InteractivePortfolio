@@ -2,7 +2,7 @@
 	"name": "Frong",
 	"time": [ "10/2025", "10/2025" ],
 	"description": "For my personal take on \"Pong,\" I went for a more chaotic party game. First to 7 wins!",
-	"related-skills": 51,
+	"related-skills": 119,
 	"contribution": [
 		"Developed a dynamic music system that fades certain tracks in or out depending on the situation",
 		"Created highly malleable dev tools so I didn't have to redesign the entire game whenever I added a new ability",
@@ -26,7 +26,7 @@
 			"url": "https://igme-202-2251.github.io/202-work-ZRedCon/Project_02/"
 		},
 		{
-			"display-text": "ITCH;;202 - Minigame Collection",
+			"display-text": "ITCH;;Minigame Collection",
 			"url": "https://zredcon.itch.io/zredcons-minigames"
 		}
 	]

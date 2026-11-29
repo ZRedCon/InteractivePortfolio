@@ -2,11 +2,11 @@
 	"name": "Interactive Portfolio",
 	"time": [ "11/2026", "11/2026" ],
 	"description": "For some reason, every idea I had for what my portfolio would look like felt impossible to accomplish with my understanding of web design. If only I could just make a game out of it, I would be able to achieve my vision... (It's gonna be real awkward if you're reading this on the website (normal (boring ((probably on mobile)))))",
-	"related-skills": 460,
+	"related-skills": 462,
 	"contribution": [
 		"Custom models",
 		"Texture work",
-		"Made system that made it so Godot editor, web build, and actual website all use the same JSON files",
+		"Made a system that lets the Godot editor, web build, and actual website all use the same JSON files",
 		"Procedural map generation"
 	],
 	"notes": [

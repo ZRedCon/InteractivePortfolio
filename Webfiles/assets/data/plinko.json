@@ -10,7 +10,7 @@
 		"UI setup"
 	],
 	"notes": [
-		"This game is part of my 202 minigame collection.",
+		"This game is part of my minigame collection.",
 		"I love the song I wrote for this game to the point I actively listen to it as I am working on tasks to this very day!"
 	],
 	"main-image": "202/PlinkoGame",
@@ -24,7 +24,7 @@
 			"url": "https://igme-202-2251.github.io/202-work-ZRedCon/Project_01/"
 		},
 		{
-			"display-text": "ITCH;;202 - Minigame Collection",
+			"display-text": "ITCH;;Minigame Collection",
 			"url": "https://zredcon.itch.io/zredcons-minigames"
 		}
 	]

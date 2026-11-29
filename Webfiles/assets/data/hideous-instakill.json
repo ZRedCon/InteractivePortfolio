@@ -5,12 +5,12 @@
 	"related-skills": 23,
 	"contribution": [
 		"Pretty much all coding beyond what Unity gave out of the box",
-		"I wrote the music; one of the first songs I ever wrote that found a home in this project :D"
+		"I wrote the music: one of the first songs I ever wrote, which found a home in this project :D"
 	],
 	"notes": [
-		"This is the first truly 3D game I have completed. While, yes, Highway to Hell uses 3D visuals, you could display that game 1:1 using purely 2D top-down assets, so I don't consider it a real 3D game. (And The Last Beach is more a tech demo than a real game)",
+		"This is the first truly 3D game I have completed. While, yes, Highway to Hell uses 3D visuals, you could display that game 1:1 using purely 2D top-down assets, so I don't consider it a real 3D game. (And The Last Beach is more of a tech demo than a real game.)",
 		"This is THE MOST CRUNCHED project here, with almost the entire thing being made in less than 3 days on a combined 8 hours of sleep.",
-		"I think one of the most interesting things I pulled off with this one is how I handled the environment. While, yes, every wall and floor has the same texture, things like wonkey geometry in the sewers or tinting in the lab did wonders for making each area still feel like it had its own identity in some shape or form.",
+		"I think one of the most interesting things I pulled off with this one is how I handled the environment. While, yes, every wall and floor has the same texture, things like wonky geometry in the sewers or tinting in the lab did wonders for making each area still feel like it had its own identity in some shape or form.",
 		"This was what taught me ProBuilder's new interface in Unity!~"
 	],
 	"main-image": "202/HIFinalBoss",
@@ -25,7 +25,7 @@
 			"url": "https://igme-202-2251.github.io/202-work-ZRedCon/Project_04/"
 		},
 		{
-			"display-text": "ITCH;;202 - Minigame Collection",
+			"display-text": "ITCH;;Minigame Collection",
 			"url": "https://zredcon.itch.io/zredcons-minigames"
 		}
 	]

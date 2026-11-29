@@ -1,7 +1,7 @@
 {
 	"name": "Space Station: Ouroboros (Hack Your Summer version)",
 	"time": [ "6/2026", "8/2026" ],
-	"description": "Due to the sheer difference in responsibilities between working with a team and working on it solo, I am splitting SS: Ouroboros into two entries (it also gives me the opportunity to talk about it more).",
+	"description": "Due to the sheer difference in responsibilities between working with a team and working on it solo, I am splitting SS: Ouroboros into two entries (it also gives me the opportunity to talk about it more). For a bit of context, the concept we had for SS: Ouroboros was that you were boarding the station to try and \"repair\" it, but in reality it's all just in your head and you're grieving the fact that you got the entire crew killed. (Don't worry, in my branch the story is different in every way, a consequence of the story not being fleshed out, and me having a story I really wanted to tell.)",
 	"related-skills": 247,
 	"contribution": [
 		"Helped with player movement",
