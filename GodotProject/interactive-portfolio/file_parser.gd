@@ -71,6 +71,7 @@ func _download(url: String) -> String:
 	var request := HTTPRequest.new()
 	add_child( request )
 	var response : Array = []
+	if request.request( url, PackedStringArray([ "Cache-Control: no-cache" ]) ) == OK: response = await request.request_completed
 	request.queue_free()
 
 	if response.is_empty() or response[ 0 ] != HTTPRequest.RESULT_SUCCESS or response[ 1 ] != 200: return ""
