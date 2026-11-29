@@ -12,7 +12,8 @@ let skillMask = ToHTML.SKILLS_MAX;
 let historyFilter = "newest";
 
 async function fetchJson(url) {
-    const response = await fetch(url);
+    // Check the server for a newer copy instead of reusing one the browser saved earlier
+    const response = await fetch(url, { cache: "no-cache" });
     if (!response.ok) {
         throw new Error(`${url}: ${response.status} ${response.statusText}`);
     }
